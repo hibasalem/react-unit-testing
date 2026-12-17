@@ -182,3 +182,12 @@
     border-right-color: var(--border);
   }
 }
+
+
+.status.paid {
+  color: green;
+}
+
+.status.overdue {
+  color: red;
+}
